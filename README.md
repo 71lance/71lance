@@ -20,7 +20,7 @@
 
 <img src="https://img.shields.io/badge/Claude-111111?style=for-the-badge&logo=anthropic&logoColor=white"/> <img src="https://img.shields.io/badge/ChatGPT-111111?style=for-the-badge&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/OpenAI%20Codex-111111?style=for-the-badge&logo=openai&logoColor=white"/>
 
-<sub>Also: Supabase · PostgreSQL · Cloudflare · WhatsApp · Bling · Nuvemshop · Bambu Lab</sub>
+<sub>Stack: Supabase · PostgreSQL · Cloudflare · GitHub · VPS hosting · WhatsApp API</sub>
 
 <div align="center">
 
