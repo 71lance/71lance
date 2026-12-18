@@ -6,7 +6,7 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/juan-carlos-4a7124309/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/juancoferreira/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.lojaforprint.com.br"><img src="https://img.shields.io/badge/Forprint-111111?style=flat-square&logo=googlechrome&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Fortaleza%2C%20Brazil-111111?style=flat-square&logo=googlemaps&logoColor=white"/>
 
