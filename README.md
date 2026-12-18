@@ -27,6 +27,8 @@
 <a href="https://www.linkedin.com/in/juancoferreira/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.lojaforprint.com.br"><img src="https://img.shields.io/badge/Forprint-111111?style=flat-square&logo=googlechrome&logoColor=white"/></a>
 
+<br/><sub><i>"Uma boa impressão é melhor que tudo."</i></sub>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b2b2b,100:000000&height=100&section=footer" width="100%"/>
 
 </div>
